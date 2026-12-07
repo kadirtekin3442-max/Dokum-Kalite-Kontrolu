@@ -1,0 +1,10 @@
+torch
+torchvision
+transformers
+scikit-learn
+pandas
+numpy
+matplotlib
+pillow
+kagglehub
+grad-cam
